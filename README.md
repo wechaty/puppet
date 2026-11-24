@@ -1,5 +1,12 @@
 # wechaty-puppet
 
+> [!IMPORTANT]
+> **This repository has moved.** `wechaty-puppet` is now developed in the Wechaty monorepo at
+> [`packages/wechaty-puppet`](https://github.com/wechaty/wechaty/tree/main/packages/wechaty-puppet),
+> with its full history ([wechaty/wechaty#3054](https://github.com/wechaty/wechaty/issues/3054)).
+> Please open issues and pull requests in [wechaty/wechaty](https://github.com/wechaty/wechaty).
+> This repository is archived and read-only.
+
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-blue.svg)](https://wechaty.js.org)
 [![NPM Version](https://badge.fury.io/js/wechaty-puppet.svg)](https://www.npmjs.com/package/wechaty-puppet)
 [![npm (tag)](https://img.shields.io/npm/v/wechaty-puppet/next.svg)](https://www.npmjs.com/package/wechaty-puppet?activeTab=versions)
